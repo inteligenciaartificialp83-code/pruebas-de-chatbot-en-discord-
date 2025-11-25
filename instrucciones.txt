@@ -1,0 +1,50 @@
+📁 Estructura del proyecto del bot de Discord
+├── bot.js                  (Código principal del bot)
+├── system-prompt.js        (Componente que define la personalidad del bot)
+├── system-prompt.txt       (Ya no se utiliza, puedes eliminarlo)
+├── package.json
+└── .env
+
+🧠 Paso 1: Crear el bot en Discord
+
+Accede al portal de desarrolladores de Discord:
+👉 https://discord.com/developers
+
+Haz clic en “Get Started” o “Comenzar”.
+
+Selecciona el botón “New Application” o “Nueva solicitud”.
+
+Asigna un nombre a tu bot y confirma la creación.
+
+Copia los siguientes datos de tu aplicación:
+
+Application ID (ID de la aplicación)
+
+Public Key (Clave pública)
+
+Dirígete a la sección Bot (en el menú lateral izquierdo).
+
+Presiona “Reset Token” (Reiniciar token) y copia el nuevo token.
+⚠️ Guárdalo en un lugar seguro, ya que no podrás verlo nuevamente.
+
+En la parte inferior, habilita todos los permisos necesarios para el bot.
+
+🔗 Paso 2: Conectar el bot con tu servidor
+
+Usa el siguiente enlace (sustituyendo el client_id por el de tu aplicación si creas uno nuevo):
+👉 https://discord.com/api/oauth2/authorize?client_id=1437236003717775394&permissions=274877958144&scope=bot
+
+Selecciona tu servidor de Discord.
+
+Haz clic en “Autorizar” para agregar el bot.
+
+💬 Paso 3: Probar el bot en tu servidor
+
+Abre el canal de texto del servidor donde añadiste el bot.
+
+Menciónalo con @ seguido de su nombre, por ejemplo:
+
+@bot hola
+
+
+Si todo está correctamente configurado, el bot responderá a tu mensaje.
